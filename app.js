@@ -87,6 +87,8 @@ const t = document.getElementById("timer");
 let timerInterval = null;
 let examEndTime = null;
 
+//TIMERR
+
 function startTimer(totalTimeMin) {
 
     // Prevent multiple timers from running
@@ -157,7 +159,7 @@ function terminate() {
 }
 
  
-// RULES → CATEGORY 
+// RULES - CATEGORY 
  
 
 acknowledgeRulesBtn.addEventListener("click", () => {
@@ -172,7 +174,7 @@ acknowledgeRulesBtn.addEventListener("click", () => {
 
 
  
-// CATEGORY → CANDIDATE
+// CATEGORY - CANDIDATE
  
 
 juniorBtn.addEventListener("click", () => {
@@ -202,7 +204,7 @@ seniorBtn.addEventListener("click", () => {
 
 
  
-// BACK → CATEGORY
+// BACK - CATEGORY
  
 
 backBtn.addEventListener("click", () => {

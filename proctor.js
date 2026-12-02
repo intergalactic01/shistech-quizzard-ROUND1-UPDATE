@@ -1,11 +1,11 @@
 //prevent tab switching 
-// ================================
+ 
 // PROCTORING
-// ================================
+ 
 
-// ================================
+
 // GET HTML ELEMENTS
-// ================================
+ 
 
 window.examStarted = false;
 
@@ -24,9 +24,7 @@ const strikeTracker =
 
 
 
-// ================================
 // STRIKE SYSTEM
-// ================================
 
 let strikes = 0;
 const maxStrikes = 1;
@@ -82,9 +80,9 @@ function registerStrike(reason) {
 }
 
 
-// ================================
+
 // TAB SWITCH / WINDOW HIDDEN
-// ================================
+
 
 document.addEventListener("visibilitychange", () => {
 
@@ -95,9 +93,9 @@ document.addEventListener("visibilitychange", () => {
 });
 
 
-// ================================
+
 // FULLSCREEN EXIT
-// ================================
+
 
 document.addEventListener("fullscreenchange", () => {
 
@@ -108,9 +106,9 @@ document.addEventListener("fullscreenchange", () => {
 });
 
 
-// ================================
+ 
 // WARNING ACKNOWLEDGEMENT
-// ================================
+
 
 acknowledgeBtn.addEventListener("click", () => {
     if (strikes >= maxStrikes) {

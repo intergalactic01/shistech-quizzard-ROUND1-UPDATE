@@ -1,7 +1,7 @@
 //main appcontent
-// ====================
+
 // GET HTML ELEMENTS
-// ====================
+ 
 console.log("wowow app.js loaded :D");
 
 
@@ -54,9 +54,9 @@ const startBtn =
     document.getElementById("startBtn");
 const warningModal =
     document.getElementById("warningModal");
-// ====================
+ 
 // GOOGLE FORM LINKS
-// ====================
+ 
 
 const forms = {
     junior: "https://docs.google.com/forms/d/e/1FAIpQLSdBpFUnqAc4Rrlggj191J7yfjKurot6ki_f3lLkv-mdgCXz6A/viewform?usp=dialog",
@@ -64,21 +64,21 @@ const forms = {
 };
 
 
-// ====================
+ 
 // CURRENT SELECTION
-// ====================
+ 
 
 let selectedDivision = "";
 let rulesAcknowledged = false; //prevent user from accessing forms w/o acknowledging rules
 
 
-// ====================
+ 
 // TIMER STUFF
-// ====================
+ 
 
-// ====================
+ 
 // TIMER STUFF
-// ====================
+ 
 
 let totalTimeMin = 30; // CHANGE TIME TOTAL HERE
 
@@ -130,9 +130,9 @@ function startTimer(totalTimeMin) {
 }
 
 
-// ====================
+ 
 // TERMINATION WWWWWWOW
-// ====================
+ 
 
 function terminate() {
 
@@ -156,9 +156,9 @@ function terminate() {
     }
 }
 
-// ====================
+ 
 // RULES → CATEGORY 
-// ====================
+ 
 
 acknowledgeRulesBtn.addEventListener("click", () => {
 
@@ -171,9 +171,9 @@ acknowledgeRulesBtn.addEventListener("click", () => {
 });
 
 
-// ====================
+ 
 // CATEGORY → CANDIDATE
-// ====================
+ 
 
 juniorBtn.addEventListener("click", () => {
 
@@ -201,9 +201,9 @@ seniorBtn.addEventListener("click", () => {
 });
 
 
-// ====================
+ 
 // BACK → CATEGORY
-// ====================
+ 
 
 backBtn.addEventListener("click", () => {
 
@@ -215,9 +215,10 @@ backBtn.addEventListener("click", () => {
 });
 
 
-// ====================
+
+ 
 // CONFIRM LOGIN
-// ====================
+ 
 
 candidateForm.addEventListener("submit", (event) => {
 
@@ -243,9 +244,9 @@ candidateForm.addEventListener("submit", (event) => {
 });
 
 
-// ====================
+ 
 // ACTUALLY START EXAM
-// ====================
+ 
 
 continueStartBtn.addEventListener("click", async () => {
 
